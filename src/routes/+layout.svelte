@@ -7,6 +7,8 @@
 
 	let { children, data }: LayoutProps = $props();
 	const enInicio = $derived(page.url.pathname === '/');
+	// Pantallas que ocupan justo el alto de la pantalla, sin pie (portada y mapa de zonas).
+	const pantallaCompleta = $derived(enInicio || page.url.pathname === '/buscar/zonas');
 	let fotoRota = $state('');
 </script>
 
@@ -20,7 +22,7 @@
 </svelte:head>
 
 <!-- La portada ocupa justo la pantalla: sin deslizar y sin pie. -->
-<div class={['flex flex-col', enInicio ? 'h-dvh overflow-hidden' : 'min-h-dvh']}>
+<div class={['flex flex-col', pantallaCompleta ? 'h-dvh overflow-hidden' : 'min-h-dvh']}>
 	<header class="sticky top-0 z-20 border-b border-slate-200/70 bg-crema/85 backdrop-blur-md">
 		<div class="mx-auto flex max-w-5xl items-center justify-between gap-3 px-4 py-3">
 			<a href={resolve('/')} class="flex items-center gap-2" aria-label="Alquilá Sgo, inicio">
@@ -67,12 +69,15 @@
 	</header>
 
 	<main
-		class={['flex-1', enInicio ? 'flex min-h-0 flex-col' : 'mx-auto w-full max-w-3xl px-4 py-8']}
+		class={[
+			'flex-1',
+			pantallaCompleta ? 'flex min-h-0 flex-col' : 'mx-auto w-full max-w-3xl px-4 py-8'
+		]}
 	>
 		{@render children()}
 	</main>
 
-	{#if !enInicio}
+	{#if !pantallaCompleta}
 		<footer class="mt-16 border-t border-slate-200/70 py-6 text-center text-sm text-slate-500">
 			Alquilá<span class="font-semibold text-sol-500">Sgo</span> · Hecho en Santiago del Estero
 		</footer>

@@ -1,0 +1,462 @@
+{
+	"lb-1-de-mayo": {
+		"ciudad": "La Banda",
+		"nombre": "1 de Mayo"
+	},
+	"lb-17-de-octubre": {
+		"ciudad": "La Banda",
+		"nombre": "17 de Octubre"
+	},
+	"lb-25-de-mayo": {
+		"ciudad": "La Banda",
+		"nombre": "25 de Mayo"
+	},
+	"lb-25-de-mayo-nuevo": {
+		"ciudad": "La Banda",
+		"nombre": "25 de Mayo Nuevo"
+	},
+	"lb-9-de-julio": {
+		"ciudad": "La Banda",
+		"nombre": "9 de Julio"
+	},
+	"lb-agua-y-energia": {
+		"ciudad": "La Banda",
+		"nombre": "Agua y Energía"
+	},
+	"lb-ampliacion-1-de-mayo": {
+		"ciudad": "La Banda",
+		"nombre": "Ampliación 1 de Mayo"
+	},
+	"lb-ampliacion-25-de-mayo": {
+		"ciudad": "La Banda",
+		"nombre": "Ampliación 25 de Mayo"
+	},
+	"lb-ampliacion-central-argentino": {
+		"ciudad": "La Banda",
+		"nombre": "Ampliación Central Argentino"
+	},
+	"lb-ampliacion-tabla-redonda": {
+		"ciudad": "La Banda",
+		"nombre": "Ampliación Tabla Redonda"
+	},
+	"lb-arturo-illia": {
+		"ciudad": "La Banda",
+		"nombre": "Arturo Illia"
+	},
+	"lb-avenida": {
+		"ciudad": "La Banda",
+		"nombre": "Avenida"
+	},
+	"lb-besares": {
+		"ciudad": "La Banda",
+		"nombre": "Besares"
+	},
+	"lb-cabildo-santiagueno": {
+		"ciudad": "La Banda",
+		"nombre": "Cabildo Santiagueño"
+	},
+	"lb-central-argentino": {
+		"ciudad": "La Banda",
+		"nombre": "Central Argentino"
+	},
+	"lb-centro": {
+		"ciudad": "La Banda",
+		"nombre": "Centro"
+	},
+	"lb-constitucion": {
+		"ciudad": "La Banda",
+		"nombre": "Constitución"
+	},
+	"lb-don-mariano": {
+		"ciudad": "La Banda",
+		"nombre": "Don Mariano"
+	},
+	"lb-dorrego": {
+		"ciudad": "La Banda",
+		"nombre": "Dorrego"
+	},
+	"lb-el-bosque": {
+		"ciudad": "La Banda",
+		"nombre": "El Bosque"
+	},
+	"lb-el-cruce": {
+		"ciudad": "La Banda",
+		"nombre": "El Cruce"
+	},
+	"lb-el-paraiso": {
+		"ciudad": "La Banda",
+		"nombre": "El Paraíso"
+	},
+	"lb-independencia": {
+		"ciudad": "La Banda",
+		"nombre": "Independencia"
+	},
+	"lb-jardin": {
+		"ciudad": "La Banda",
+		"nombre": "Jardín"
+	},
+	"lb-juan-felipe-ibarra": {
+		"ciudad": "La Banda",
+		"nombre": "Juan Felipe Ibarra"
+	},
+	"lb-la-bajada": {
+		"ciudad": "La Banda",
+		"nombre": "La Bajada"
+	},
+	"lb-la-guarida": {
+		"ciudad": "La Banda",
+		"nombre": "La Guarida"
+	},
+	"lb-la-isla": {
+		"ciudad": "La Banda",
+		"nombre": "La Isla"
+	},
+	"lb-los-alamos": {
+		"ciudad": "La Banda",
+		"nombre": "Los Álamos"
+	},
+	"lb-los-lagos": {
+		"ciudad": "La Banda",
+		"nombre": "Los Lagos"
+	},
+	"lb-los-naranjos": {
+		"ciudad": "La Banda",
+		"nombre": "Los Naranjos"
+	},
+	"lb-menendez": {
+		"ciudad": "La Banda",
+		"nombre": "Menéndez"
+	},
+	"lb-misky-mayu": {
+		"ciudad": "La Banda",
+		"nombre": "Misky Mayu"
+	},
+	"lb-nuestra-sra-de-lourdes": {
+		"ciudad": "La Banda",
+		"nombre": "Nuestra Sra. de Lourdes"
+	},
+	"lb-ramos-taboada": {
+		"ciudad": "La Banda",
+		"nombre": "Ramos Taboada"
+	},
+	"lb-rio-dulce": {
+		"ciudad": "La Banda",
+		"nombre": "Río Dulce"
+	},
+	"lb-rubia-moreno": {
+		"ciudad": "La Banda",
+		"nombre": "Rubia Moreno"
+	},
+	"lb-salta-prolongacion": {
+		"ciudad": "La Banda",
+		"nombre": "Salta Prolongación"
+	},
+	"lb-san-carlos": {
+		"ciudad": "La Banda",
+		"nombre": "San Carlos"
+	},
+	"lb-san-fernando": {
+		"ciudad": "La Banda",
+		"nombre": "San Fernando"
+	},
+	"lb-san-javier": {
+		"ciudad": "La Banda",
+		"nombre": "San Javier"
+	},
+	"lb-santa-clara": {
+		"ciudad": "La Banda",
+		"nombre": "Santa Clara"
+	},
+	"lb-sarmiento": {
+		"ciudad": "La Banda",
+		"nombre": "Sarmiento"
+	},
+	"lb-union-ferroviaria": {
+		"ciudad": "La Banda",
+		"nombre": "Unión Ferroviaria"
+	},
+	"lb-villa-elena": {
+		"ciudad": "La Banda",
+		"nombre": "Villa Elena"
+	},
+	"lb-villa-eloisa": {
+		"ciudad": "La Banda",
+		"nombre": "Villa Eloísa"
+	},
+	"lb-villa-griselda": {
+		"ciudad": "La Banda",
+		"nombre": "Villa Griselda"
+	},
+	"lb-villa-ines": {
+		"ciudad": "La Banda",
+		"nombre": "Villa Inés"
+	},
+	"lb-villa-juana": {
+		"ciudad": "La Banda",
+		"nombre": "Villa Juana"
+	},
+	"lb-villa-margarita": {
+		"ciudad": "La Banda",
+		"nombre": "Villa Margarita"
+	},
+	"lb-villa-nueva": {
+		"ciudad": "La Banda",
+		"nombre": "Villa Nueva"
+	},
+	"lb-villa-rosita": {
+		"ciudad": "La Banda",
+		"nombre": "Villa Rosita"
+	},
+	"lb-villa-suaya": {
+		"ciudad": "La Banda",
+		"nombre": "Villa Suaya"
+	},
+	"lb-w-abalos": {
+		"ciudad": "La Banda",
+		"nombre": "W Ábalos"
+	},
+	"sde-8-de-abril": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "8 de Abril"
+	},
+	"sde-aeropuerto": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Aeropuerto"
+	},
+	"sde-almirante-brown": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Almirante Brown"
+	},
+	"sde-america-del-sur": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "América del Sur"
+	},
+	"sde-autonomia": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Autonomía"
+	},
+	"sde-belen": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Belén"
+	},
+	"sde-belgrano": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Belgrano"
+	},
+	"sde-bruno-volta": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Bruno Volta"
+	},
+	"sde-cabildo": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Cabildo"
+	},
+	"sde-caceres": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Cáceres"
+	},
+	"sde-campo-contreras": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Campo Contreras"
+	},
+	"sde-centenario": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Centenario"
+	},
+	"sde-centro": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Centro"
+	},
+	"sde-colon": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Colón"
+	},
+	"sde-congreso": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Congreso"
+	},
+	"sde-coronel-borges": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Coronel Borges"
+	},
+	"sde-don-bosco": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Don Bosco"
+	},
+	"sde-ejercito-argentino": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Ejército Argentino"
+	},
+	"sde-el-vinalar": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "El Vinalar"
+	},
+	"sde-francisco-de-aguirre": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Francisco de Aguirre"
+	},
+	"sde-general-jose-de-san-martin": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "General José de San Martín"
+	},
+	"sde-general-mosconi": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "General Mosconi"
+	},
+	"sde-general-paz": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "General Paz"
+	},
+	"sde-huaico-hondo": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Huaico Hondo"
+	},
+	"sde-independencia": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Independencia"
+	},
+	"sde-industria": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Industria"
+	},
+	"sde-islas-malvinas": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Islas Malvinas"
+	},
+	"sde-jardin": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Jardín"
+	},
+	"sde-john-kennedy": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "John Kennedy"
+	},
+	"sde-jorge-newbery": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Jorge Newbery"
+	},
+	"sde-juan-bautista-alberdi": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Juan Bautista Alberdi"
+	},
+	"sde-juan-diaz-de-solis": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Juan Díaz de Solís"
+	},
+	"sde-juan-felipe-ibarra": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Juan Felipe Ibarra"
+	},
+	"sde-juramento": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Juramento"
+	},
+	"sde-la-alhambra": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "La Alhambra"
+	},
+	"sde-la-catolica": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "La Católica"
+	},
+	"sde-la-costa": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "La Costa"
+	},
+	"sde-las-flores": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Las Flores"
+	},
+	"sde-libertad": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Libertad"
+	},
+	"sde-los-inmigrantes": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Los Inmigrantes"
+	},
+	"sde-mariano-moreno": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Mariano Moreno"
+	},
+	"sde-nestor-kirchner": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Néstor Kirchner"
+	},
+	"sde-papa-juan-xxiii": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Papa Juan XXIII"
+	},
+	"sde-parque-aguirre": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Parque Aguirre"
+	},
+	"sde-primera-junta": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Primera Junta"
+	},
+	"sde-ramon-carrillo": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Ramón Carrillo"
+	},
+	"sde-reconquista": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Reconquista"
+	},
+	"sde-rivadavia": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Rivadavia"
+	},
+	"sde-saenz-pena": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Sáenz Peña"
+	},
+	"sde-saint-germes": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Saint Germes"
+	},
+	"sde-san-francisco-solano": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "San Francisco Solano"
+	},
+	"sde-santa-lucia": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Santa Lucía"
+	},
+	"sde-santa-rosa-de-lima": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Santa Rosa de Lima"
+	},
+	"sde-sargento-cabral": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Sargento Cabral"
+	},
+	"sde-sarmiento": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Sarmiento"
+	},
+	"sde-sector-lomas-del-golf": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Sector Lomas del Golf"
+	},
+	"sde-siglo-xx": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Siglo XX"
+	},
+	"sde-siglo-xxi": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Siglo XXI"
+	},
+	"sde-sixto-palavecino": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Sixto Palavecino"
+	},
+	"sde-tradicion": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Tradición"
+	},
+	"sde-villa-del-carmen": {
+		"ciudad": "Santiago del Estero",
+		"nombre": "Villa del Carmen"
+	}
+}
