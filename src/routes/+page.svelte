@@ -133,7 +133,10 @@
 		</span>
 		<span class="text-xl font-extrabold">Publicar mi propiedad</span>
 	</a>
-	<div class="flex items-center gap-4 rounded-3xl bg-white p-5 shadow-xl ring-1 ring-slate-200">
+	<a
+		href={resolve('/buscar')}
+		class="flex items-center gap-4 rounded-3xl bg-white p-5 shadow-xl ring-1 ring-slate-200 transition hover:-translate-y-0.5 hover:ring-marca-200"
+	>
 		<span class="grid h-14 w-14 shrink-0 place-items-center rounded-2xl bg-marca-50 text-marca-700">
 			<svg
 				viewBox="0 0 24 24"
@@ -147,11 +150,6 @@
 				<circle cx="11" cy="11" r="6.5" /><path d="m20 20-4.2-4.2" />
 			</svg>
 		</span>
-		<span class="flex items-center gap-2 text-xl font-extrabold">
-			Buscar alquiler
-			<span class="rounded-full bg-sol-100 px-2 py-0.5 text-xs font-bold text-sol-600">
-				Pronto
-			</span>
-		</span>
-	</div>
+		<span class="text-xl font-extrabold">Buscar alquiler</span>
+	</a>
 </section>
